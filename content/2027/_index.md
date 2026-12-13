@@ -9,7 +9,7 @@ draft: true
 <!-- JUMBO -->
 <!-- TODO: replace the IAQI stand-ins with the QCrypt 2027 background and logo in static/images/2027/ -->
 
-{{% jumbo img="/images/placeholder/background.svg" imgLabel="QCrypt 2027 background" logo="/images/2027/test_logos/test1.png" %}}
+{{% jumbo img="/images/placeholder/background.svg" imgLabel="QCrypt 2027 background" logo="/images/placeholder/logo.svg" %}}
 
 ## 23–27 August 2027
 ## Vienna, Austria
