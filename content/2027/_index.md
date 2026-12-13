@@ -3,7 +3,7 @@ title: Home
 year: 2027
 type: home
 layout: home
-draft: true
+draft: false
 ---
 
 <!-- JUMBO -->
