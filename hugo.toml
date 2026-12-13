@@ -71,7 +71,7 @@ enableMissingTranslationPlaceholders = true
   themeColor = "#C8102E" # Pantone 186 C # stand-in (IAQI maroon); TODO: same as --primary in theme-2027.scss
   [params.2027.logos] # TODO: the 2027 images in static/images/2027/ (formats: website guide, "Stand-in images")
     jumbo = "/images/placeholder/background.svg"
-    header = "/images/2027/test_logos/test2.png"
+    header = "/images/2027/test_logos/test3.png"
     banner = "/images/placeholder/banner.svg"
 
 [params.logos]
