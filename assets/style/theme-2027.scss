@@ -2,9 +2,13 @@
 @use "theme";
 
 :root {
-    --jumbo-logo-width: 600px;   // home-page logo, theme default 400px
-    --toolbar-height: 4.625rem;  // taller top bar so the header logo can grow, theme default 3.25rem
-    --primary: #C8102E; // Pantone 186 C ...
+    // Logo sizes: 1 = theme default, 1.5 = 50% bigger, 0.8 = 20% smaller
+    --jumbo-logo-scale: 1.5;   // big logo on the home-page photo
+    --header-logo-scale: 1.5;  // small logo in the top bar (the bar grows with it)
+
+    --jumbo-logo-width: calc(400px * var(--jumbo-logo-scale));
+    --toolbar-height: calc(2.75rem * var(--header-logo-scale) + 0.5rem);
+    --primary: #C8102E; // Pantone 186 C
 }
 
 :root {
@@ -70,7 +74,6 @@ flex-wrap: wrap;
     content: "#" attr(value) ".";
 }
 
-// header logo 50% bigger (theme: max 180px wide)
 body > header .logo img {
-    max-width: 270px;
+    max-width: calc(180px * var(--header-logo-scale));
 }
