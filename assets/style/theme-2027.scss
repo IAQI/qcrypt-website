@@ -2,6 +2,12 @@
 @use "theme";
 
 :root {
+    --jumbo-logo-width: 600px;   // home-page logo, theme default 400px
+    --toolbar-height: 4.625rem;  // taller top bar so the header logo can grow, theme default 3.25rem
+    --primary: #C8102E; // Pantone 186 C ...
+}
+
+:root {
     --primary: #C8102E; // Pantone 186 C // stand-in (IAQI maroon). TODO: the QCrypt 2027 colour, also themeColor in hugo.toml
 }  
 
@@ -59,6 +65,12 @@ flex-wrap: wrap;
 }
 
 
+
 [class*="2027"] .poster-list>li::marker{
     content: "#" attr(value) ".";
+}
+
+// header logo 50% bigger (theme: max 180px wide)
+body > header .logo img {
+    max-width: 270px;
 }
