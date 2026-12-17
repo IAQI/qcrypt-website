@@ -3,7 +3,7 @@
 
 :root {
     // Logo sizes: 1 = theme default, 1.5 = 50% bigger, 0.8 = 20% smaller
-    --jumbo-logo-scale: 1.5;   // big logo on the home-page photo
+    --jumbo-logo-scale: 1.75;   // big logo on the home-page photo
     --header-logo-scale: 1.5;  // small logo in the top bar (the bar grows with it)
 
     --jumbo-logo-width: calc(400px * var(--jumbo-logo-scale));
