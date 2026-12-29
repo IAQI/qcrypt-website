@@ -1,6 +1,6 @@
 ---
 title: Gláucia Murta
-surname: 1_Doe
+surname: 1
 subtitle: Technical University of Vienna
 photoURL: /2027/team/images/Glaucia.png
 job: LOC Chair
