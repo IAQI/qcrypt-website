@@ -14,7 +14,7 @@ You can contact the Local Organizing Committee via email to {{< button-link labe
 
 {{< teams types="orgchairs,org" year=2027 >}}
 
-### LOC support:
+## LOC support:
 
 - Patrick Andriolo (TU Wien)
 - Alexandra Bergmayr-Mann (TU Wien)
