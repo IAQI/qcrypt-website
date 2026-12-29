@@ -2,7 +2,7 @@
 title: QCrypt 2028
 year: 2027
 type: partners
-draft: true
+draft: false
 ---
 
 ## QCrypt 2028

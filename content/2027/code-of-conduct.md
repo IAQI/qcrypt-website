@@ -3,7 +3,7 @@ aliases:
   - /2027/attend/code-of-conduct/
 title: Code of Conduct
 year: 2027
-draft: true
+draft: false
 type: no_toc
 menu:
     2027:

@@ -1,7 +1,7 @@
 ---
 title: QCrypt History
 year: 2027
-draft: true
+draft: false
 type: text_page
 menu:
     2027:
