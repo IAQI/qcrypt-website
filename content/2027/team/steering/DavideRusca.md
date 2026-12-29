@@ -1,6 +1,6 @@
 ---
 title: Davide Rusca 
-surname: Rusca
+surname: 1-Rusca
 subtitle: University of Vigo
 photoURL: /2027/team/images/DavideRusca.jpg
 job: SC Chair
