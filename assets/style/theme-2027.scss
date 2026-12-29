@@ -77,3 +77,8 @@ flex-wrap: wrap;
 body > header .logo img {
     max-width: calc(180px * var(--header-logo-scale));
 }
+
+/* Committees: at most three people per row */
+.section.team ul.members > li {
+    flex-basis: max(300px, calc((100% - 12rem) / 3 - 1px));
+}
