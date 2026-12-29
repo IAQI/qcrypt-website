@@ -1,5 +1,5 @@
 ---
-title: LiQian
+title: Li Qian
 surname: 2
 subtitle: University of Waterloo
 photoURL: /2027/team/images/LiQian.jpg
