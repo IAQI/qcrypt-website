@@ -1,7 +1,7 @@
 ---
 title: Sessions
 year: 2027
-draft: true
+draft: false
 type: sessions
 menu:
     2027:

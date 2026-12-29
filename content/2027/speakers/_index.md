@@ -1,7 +1,7 @@
 ---
 title: Speakers
 year: 2027
-draft: true
+draft: false
 type: speakers
 layout: list_with_header
 menu:
