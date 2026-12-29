@@ -1,9 +1,9 @@
 ---
 title: Florian Kanitschar
-surname: 1_Doe
+surname: 2
 subtitle: Austrian Institute of Technology
 photoURL: /2027/team/images/Florian.png
-job: LOC Chair
+job: LOC Member
 type: org
 year: 2027
 socials:
