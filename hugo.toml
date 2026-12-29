@@ -72,7 +72,7 @@ enableMissingTranslationPlaceholders = true
   [params.2027.logos] # TODO: the 2027 images in static/images/2027/ (formats: website guide, "Stand-in images")
     jumbo = "/images/placeholder/background.svg"
     header = "/images/2027/test_logos/test6_menu.svg"
-    banner = "/images/2027/test_logos/1.png"
+    banner = "/images/2027/test_logos/1.jpg"
 
 [params.logos]
     footer = "/images/logos/netlify-color-accent.svg"
