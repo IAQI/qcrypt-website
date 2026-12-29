@@ -7,6 +7,6 @@ job: LOC Chair
 type: orgchairs
 year: 2027
 socials:
-    - link: "https://quoi-theory.at/glaucia-murta"
+    - link: "https://quoi-theory.at/qfunc"
       name: Site
 ---
