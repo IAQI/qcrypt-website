@@ -2,7 +2,7 @@
 title: Schedule
 year: 2027
 type: schedule
-draft: true
+draft: false
 horizontal: false
 menu:
     2027:
