@@ -1,6 +1,6 @@
 ---
 title: Davide Bacco
-surname: Bacco
+surname: 2-Bacco
 subtitle: University of Florence
 photoURL: /2027/team/images/DavideBacco.jpg
 job: SC Co-Chair
