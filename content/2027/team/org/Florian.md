@@ -1,6 +1,6 @@
 ---
 title: Florian Kanitschar
-surname: 2
+surname: Kanitschar
 subtitle: Austrian Institute of Technology (AIT)
 photoURL: /2027/team/images/Florian.png
 job: LOC Member
