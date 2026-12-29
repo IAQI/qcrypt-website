@@ -1,7 +1,7 @@
 ---
 title: Gláucia Murta
 surname: Murta
-subtitle: Technical University of Vienna (TU Wien)
+subtitle: TU Wien
 photoURL: /2027/team/images/Glaucia.png
 job: LOC Chair
 type: orgchairs
