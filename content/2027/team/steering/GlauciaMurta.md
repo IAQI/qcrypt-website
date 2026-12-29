@@ -2,7 +2,7 @@
 title: Gláucia Murta
 surname: Murta
 subtitle: Technical University of Vienna (TU Wien)
-photoURL: /2027/team/images/Glaucia.pns
+photoURL: /2027/team/images/Glaucia.png
 job: SC Member
 type: steering
 year: 2027
