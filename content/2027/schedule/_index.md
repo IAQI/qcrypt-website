@@ -15,4 +15,4 @@ menu:
        python3 ../conference-theme/scripts/generate_schedule.py --year 2027 --program program/program-2027.csv
      (see README.md). -->
 
-All times are in Vienna time (CEST). Click on a session for abstracts, speakers and slides.
+This is a preliminary schedule and may change. All times are in Vienna time (CEST).
