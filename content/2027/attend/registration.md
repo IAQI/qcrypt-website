@@ -35,7 +35,22 @@ QCrypt is the annual international scientific conference presenting the latest r
 
 People who register agree to abide by the <a href={{<relref "/2027/code-of-conduct">}}>conference code of conduct</a>.
 
-## Visa
+## Visa Requirements and Support
 
-Austria is part of the Schengen area. Travellers from certain countries need a Schengen visa to enter Austria; see the [Austrian Federal Ministry for European and International Affairs](https://www.bmeia.gv.at/en/travel-stay/entry-and-residence-in-austria) for details.
-<!-- TODO: how to request a letter of invitation -->
+Citizens of EU/EEA countries and Switzerland, as well as citizens of countries eligible for visa-free entry
+to Austria, do not require a visa to attend the conference for a short-term stay of up to 90 days within a
+180-day period. Please consult the list of countries eligible for visa-free entry to Austria. If your country of
+citizenship is not included in this list and you do not already hold a valid residence permit or visa entitling
+you to travel to Austria, you will generally need to apply for a Schengen visa (Visa C).
+
+Visa applications should generally be submitted to the competent Austrian embassy or consulate in your
+country of residence or its designated visa application center. Further information is available on
+the website of the [Austrian Federal Ministry for European and International Affairs](https://www.bmeia.gv.at/en/travel-stay/entry-and-residence-in-austria). 
+
+Participants who need to apply for a visa may request an invitation letter during the conference registration process. We strongly
+encourage these participants to register early and initiate the visa application process well in advance of
+the conference, ideally 3 months before the start of travel.
+
+TU Wien’s [International Welcome and Engagement Center (IWEC)](https://www.tuwien.at/en/tu-wien/organisation/central-divisions/international-relations-and-global-affairs/international-welcome-and-engagement-center-iwec) can offer individual guidance to
+conference participants regarding visa requirements, application procedures and supporting
+documentation. For assistance, please contact welcome.international@tuwien.ac.at.
