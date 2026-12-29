@@ -1,7 +1,7 @@
 ---
 title: David Elkouss
 surname: Elkouss
-subtitle: Okinawa Institute for Science and Technology
+subtitle: Okinawa Institute for Science and Technology (OIST)
 photoURL: /2027/team/images/DavidElkouss.jpg
 job: SC Member
 type: steering
