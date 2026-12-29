@@ -1,6 +1,6 @@
 ---
 title: Evgenyia Schimpf
-surname: 2
+surname: Schimpf
 subtitle: Technical University of Vienna
 photoURL: /2027/team/images/Evgenyia.png
 job: LOC Member
