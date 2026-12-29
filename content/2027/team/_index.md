@@ -14,7 +14,7 @@ You can contact the Local Organizing Committee via email to {{< button-link labe
 
 {{< teams types="orgchairs,org" year=2027 >}}
 
-### Local organizing support (in alphabetical order by last name):
+### LOC support:
 
 - Patrick Andriolo (TU Wien)
 - Alexandra Bergmayr-Mann (TU Wien)
@@ -32,6 +32,6 @@ You can contact the Local Organizing Committee via email to {{< button-link labe
 
 You can contact the PC chairs via email to {{< button-link label="pcchairs2027@qcrypt.net" url="mailto:pcchairs2027@qcrypt.net" icon="email" >}}<br>
 
-## PC members (in alphabetical order by last name)
+## PC members
 
 To be announced.
