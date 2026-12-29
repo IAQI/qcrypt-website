@@ -17,8 +17,15 @@ menu:
 
 ### How to get to the conference venue
 
-<!-- TODO: venue address, map link, public transport (Wiener Linien) -->
-Details will be announced in due course.
+The conference takes place at TU Wien, Campus Gußhaus, in lecture hall [To insert]:
+
+**TU Wien**<br>
+Gußhausstraße 27–29<br>
+1040 Vienna, Austria
+
+{{< button-link label="Open map" url="https://maps.tuwien.ac.at/?q=CDEG13" icon="link" >}}
+
+By public transport: By subway. the closest station is Taubstummengasse in the line U1; By tram, lines 1 or 62 to Paulanergasse arrive close to the conference venue.
 
 ## Accommodation
 
