@@ -1,7 +1,7 @@
 ---
 title: Gláucia Murta
 surname: 1_Doe
-subtitle: Atominstitut - Technical University of Vienna
+subtitle: Technical University of Vienna
 photoURL: /2027/team/images/Glaucia.png
 job: LOC Chair
 type: org
