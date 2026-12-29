@@ -7,6 +7,6 @@ job: LOC Co-Chair
 type: orgchairs
 year: 2027
 socials:
-    - link: "https://quoi-theory.at/marcus-huber"
+    - link: "https://quoi-theory.at/quit/home"
       name: Site
 ---
