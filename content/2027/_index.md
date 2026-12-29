@@ -32,7 +32,7 @@ draft: false
 ##
 {{% /jumbo %}}
 
-{{% home-info what="Dates:23–27 Aug 2027,City:Vienna,Edition:17th," class="primary" %}}
+{{% home-info what=":23–27 Aug 2027,:Vienna,:17th edition" class="primary" %}}
 
 ## What is QCrypt 2027?
 
