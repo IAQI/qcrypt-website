@@ -2,7 +2,7 @@
 year: 2027
 title: Sponsors
 type: partners
-draft: true
+draft: false
 ---
 
 ## Call for Sponsors
