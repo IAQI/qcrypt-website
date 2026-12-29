@@ -3,7 +3,7 @@ title: Committees
 year: 2027
 type: team
 layout: list_with_header
-draft: true
+draft: false
 ---
 
 <!-- One page per member in content/2027/team/<committee>/, portraits in team/images/ (see content/2026/team/). -->
