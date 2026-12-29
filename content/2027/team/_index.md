@@ -18,7 +18,7 @@ You can contact the Local Organizing Committee via email to {{< button-link labe
 
 - Patrick Andriolo (TU Wien)
 - Alexandra Bergmayr-Mann (TU Wien)
-- Nadine Hilmar (TU Wien, University of Vienna)
+- Nadine Hilmar (TU Wien)
 - Monika Mothsara (TU Wien)
 
 ## Steering Committee
