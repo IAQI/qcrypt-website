@@ -3,7 +3,7 @@ title: Marcus Huber
 surname: 1
 subtitle: Technical University of Vienna, Institute for Quantum Optics and Quantum Information
 photoURL: /2027/team/images/Marquinhos.png
-job: LOC Chair
+job: LOC Co-Chair
 type: org
 year: 2027
 socials:
