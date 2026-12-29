@@ -25,7 +25,7 @@ Gußhausstraße 27–29<br>
 
 {{< button-link label="Open map" url="https://maps.tuwien.ac.at/?q=CDEG13" icon="link" >}}
 
-By public transport: By subway. the closest station is Taubstummengasse in the line U1; By tram, lines 1 or 62 to Paulanergasse arrive close to the conference venue.
+By public transport: The closest subway station is Taubstummengasse in the line U1; By tram, lines 1 or 62 to Paulanergasse arrive close to the conference venue.
 
 ## Accommodation
 
