@@ -1,6 +1,6 @@
 ---
 title: Paul Erker
-surname: 1_Doe
+surname: 2
 subtitle: Technical University of Vienna, Institute for Quantum Optics and Quantum Information
 photoURL: /2027/team/images/Pauli.png
 job: LOC Chair
