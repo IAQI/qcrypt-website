@@ -69,12 +69,13 @@ Important dates, all 23:59 AoE (Anywhere on Earth)
 <!-- TODO: venue address and image="/images/2027/<venue>.jpg" -->
 
 {{% home-location
-    address="Vienna, Austria"
+    image="/images/2027/test_logos/4.jpg"
+    address="TU Wien, Gußhausstraße 27-29, 1040 Vienna, Austria"
     %}}
 
 ## The 2027 venue
 
-<strong>Venue and organizers to be announced.</strong>
+<strong>TU Wien, Campus Gußhaus</strong>
 
 {{% /home-location %}}
 
