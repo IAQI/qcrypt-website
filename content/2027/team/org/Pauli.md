@@ -1,7 +1,7 @@
 ---
 title: Paul Erker
 surname: Erker
-subtitle: Leads the Quantum Clocks & Information Processing group at TU Wien and is senior postdoc at IQOQI Vienna.
+subtitle: Leads the Quantum Clocks & Information Processing group at TU Wien and is a senior postdoc at IQOQI Vienna.
 photoURL: /2027/team/images/Pauli.png
 job: LOC Member
 type: org
