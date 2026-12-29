@@ -1,6 +1,6 @@
 ---
 title: Gláucia Murta
-surname: 1-Murta
+surname: Murta
 subtitle: TU Wien
 photoURL: /2027/team/images/Glaucia.png
 job: SC Member
