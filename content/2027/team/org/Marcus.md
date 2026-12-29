@@ -1,7 +1,7 @@
 ---
 title: Marcus Huber
 surname: 2-Huber
-subtitle: Professor of Quantum Information, leading the theory department TU Wien and an experimental group at the Institute for Quantum Optics and Quantum Information (IQOQI).
+subtitle: Professor leading the Quantum Information theory research unit at TU Wien and an experimental group at the Institute for Quantum Optics and Quantum Information (IQOQI).
 photoURL: /2027/team/images/Marquinhos.png
 job: LOC Co-Chair
 type: orgchairs
