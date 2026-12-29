@@ -45,11 +45,12 @@ you to travel to Austria, you will generally need to apply for a Schengen visa (
 
 Visa applications should generally be submitted to the competent Austrian embassy or consulate in your
 country of residence or its designated visa application center. Further information is available on
-the website of the [Austrian Federal Ministry for European and International Affairs](https://www.bmeia.gv.at/en/travel-stay/entry-and-residence-in-austria). 
+the website of the [Austrian Federal Ministry for European and International Affairs](https://www.bmeia.gv.at/en/travel-stay/entry-and-residence-in-austria).
 
-Participants who need to apply for a visa may request an invitation letter during the conference registration process. We strongly
-encourage these participants to register early and initiate the visa application process well in advance of
-the conference, ideally 3 months before the start of travel.
+Participants who need to apply for a visa may request an invitation letter during the conference
+registration process. We strongly encourage these participants to register early and initiate the visa
+application process well in advance of the conference, ideally 3 months before the start of travel.
+If you have any questions, please contact us at 2027@qcrypt.net.
 
 TU Wien’s [International Welcome and Engagement Center (IWEC)](https://www.tuwien.at/en/tu-wien/organisation/central-divisions/international-relations-and-global-affairs/international-welcome-and-engagement-center-iwec) can offer individual guidance to
 conference participants regarding visa requirements, application procedures and supporting
