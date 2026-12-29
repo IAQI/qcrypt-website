@@ -12,7 +12,7 @@ draft: false
 
 You can contact the Local Organizing Committee via email to {{< button-link label="2027@qcrypt.net" url="mailto:2027@qcrypt.net" icon="email" >}}
 
-{{< teams types="org" year=2027 >}}
+{{< teams types="orgchairs,org" year=2027 >}}
 
 ## Steering Committee
 
