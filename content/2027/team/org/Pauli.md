@@ -7,6 +7,6 @@ job: LOC Member
 type: org
 year: 2027
 socials:
-    - link: "https://quoi-theory.at/paul-erker"
+    - link: "https://quoi-theory.at/equipt"
       name: Site
 ---
