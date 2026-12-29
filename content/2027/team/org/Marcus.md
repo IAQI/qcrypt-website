@@ -1,6 +1,6 @@
 ---
 title: Marcus Huber
-surname: Huber
+surname: 2-Huber
 subtitle: Technical University of Vienna (TU Wien), Institute for Quantum Optics and Quantum Information (IQOQI)
 photoURL: /2027/team/images/Marquinhos.png
 job: LOC Co-Chair
