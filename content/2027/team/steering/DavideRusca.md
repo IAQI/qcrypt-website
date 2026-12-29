@@ -1,5 +1,5 @@
 ---
-title: Davisde Rusca 
+title: Davide Rusca 
 surname: 1
 subtitle: University of Vigo
 photoURL: /2027/team/images/DavideRusca.jpg
