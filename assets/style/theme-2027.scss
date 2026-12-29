@@ -82,3 +82,8 @@ body > header .logo img {
 .section.team ul.members > li {
     flex-basis: max(300px, calc((100% - 12rem) / 3 - 1px));
 }
+
+/* Committees: keep the line breaks typed in "subtitle" */
+.section.team ul.members .label h4 {
+    white-space: pre-line;
+}
