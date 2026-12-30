@@ -98,3 +98,8 @@ body > header .logo img {
         font-size: 2.5rem;
     }
 }
+
+/* Committees: photo borders in the site's main colour */
+.section.team ul.members > li .photo {
+    box-shadow: 0 0 0 var(--space-2) var(--primary);
+}
