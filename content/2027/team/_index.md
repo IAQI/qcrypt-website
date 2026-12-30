@@ -16,7 +16,7 @@ You can contact the Local Organizing Committee via email to {{< button-link labe
 
 ## LOC support
 
-{{< teams types="locsupport" year=2027 >}}
+{{< teams types="locsupport,locsupport2" year=2027 >}}
 
 ## Steering Committee
 
