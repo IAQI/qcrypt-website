@@ -69,7 +69,7 @@ Important dates, all 23:59 AoE (Anywhere on Earth)
 <!-- TODO: venue address and image="/images/2027/<venue>.jpg" -->
 
 {{% home-location
-    image="/images/2027/test_logos/4.jpg"
+    image="/images/2027/test_logos/7.png"
     address="TU Wien, Gußhausstraße 27-29, 1040 Vienna, Austria"
     %}}
 
