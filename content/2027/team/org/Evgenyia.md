@@ -1,7 +1,7 @@
 ---
 title: Evgenyia Schimpf
 surname: Schimpf
-subtitle: Administrative Assistant in the Secretariat of TU Wien and brings over a decade of experience in organizing scientific events.
+subtitle: TU Wien
 photoURL: /2027/team/images/Evgenyia.png
 job: LOC Member
 type: org
