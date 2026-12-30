@@ -1,7 +1,7 @@
 ---
 title: Gláucia Murta
 surname: 1-Murta
-subtitle: Assistant Professor at the Atominstitut of TU Wien, where she leads the Quantum Foundations and Cryptography group.
+subtitle: TU Wien
 photoURL: /2027/team/images/Glaucia.png
 job: LOC Chair
 type: orgchairs
