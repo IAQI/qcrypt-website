@@ -16,10 +16,7 @@ You can contact the Local Organizing Committee via email to {{< button-link labe
 
 ## LOC support
 
-- Patrick Andriolo (TU Wien)
-- Alexandra Bergmayr-Mann (TU Wien)
-- Nadine Hilmar (TU Wien)
-- Monika Mothsara (TU Wien)
+{{< teams types="locsupport" year=2027 >}}
 
 ## Steering Committee
 
