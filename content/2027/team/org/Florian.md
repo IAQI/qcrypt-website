@@ -1,7 +1,7 @@
 ---
 title: Florian Kanitschar
 surname: Kanitschar
-subtitle: Scientist in the Optical Quantum Technologies unit at Austrian Institute of Technology (AIT).
+subtitle: Austrian Institute of Technology (AIT).
 photoURL: /2027/team/images/Florian.png
 job: LOC Member
 type: org
